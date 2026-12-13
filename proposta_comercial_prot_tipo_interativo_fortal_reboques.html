@@ -1,0 +1,1197 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proposta Comercial &amp; Protótipo Beta — Fortal Reboques</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,700;0,800;0,900;1,700;1,800;1,900&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['"Exo 2"', 'sans-serif'],
+          },
+          colors: {
+            fortal: {
+              black: '#0D0D0D',
+              graphite: '#1F1F23',
+              red: '#E10600',
+              darkred: '#8F0400',
+              silver: '#D8DCE0',
+              steel: '#7A8087',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Efeito metálico escovado fiel à identidade da Fortal Reboques */
+    .brushed-steel-text {
+      background: linear-gradient(180deg, #FFFFFF 0%, #D8DCE0 45%, #8E959E 52%, #E2E6EA 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+    }
+    .brushed-steel-bg {
+      background: repeating-linear-gradient(
+        90deg,
+        rgba(255,255,255,0.03) 0px,
+        rgba(255,255,255,0.03) 1px,
+        transparent 1px,
+        transparent 3px
+      ), linear-gradient(135deg, #1F1F23 0%, #0D0D0D 100%);
+    }
+    /* Diagonal estrutural inspirada no manual e nas referências */
+    .fortal-slash {
+      transform: skewX(-14deg);
+    }
+    .fortal-unslash {
+      transform: skewX(14deg);
+    }
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0D0D0D;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #2e2e34;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #E10600;
+    }
+    /* Estilos de impressão para exportar proposta */
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #ffffff !important; color: #0D0D0D !important; }
+      .print-break { page-break-before: always; }
+    }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Inter, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.-right-24{right:-6rem}.-top-24{top:-6rem}.right-0{right:0px}.right-12{right:3rem}.right-16{right:4rem}.top-0{top:0px}.z-0{z-index:0}.z-10{z-index:10}.z-30{z-index:30}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-1\.5{margin-bottom:0.375rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mb-8{margin-bottom:2rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-1\.5{margin-top:0.375rem}.mt-2{margin-top:0.5rem}.mt-3{margin-top:0.75rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.aspect-\[4\/3\]{aspect-ratio:4/3}.h-1{height:0.25rem}.h-10{height:2.5rem}.h-11{height:2.75rem}.h-16{height:4rem}.h-2{height:0.5rem}.h-3{height:0.75rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-7{height:1.75rem}.h-8{height:2rem}.h-96{height:24rem}.h-full{height:100%}.w-1{width:0.25rem}.w-1\.5{width:0.375rem}.w-10{width:2.5rem}.w-11{width:2.75rem}.w-2{width:0.5rem}.w-2\.5{width:0.625rem}.w-3{width:0.75rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-7{width:1.75rem}.w-8{width:2rem}.w-96{width:24rem}.w-full{width:100%}.max-w-2xl{max-width:42rem}.max-w-6xl{max-width:72rem}.max-w-7xl{max-width:80rem}.max-w-lg{max-width:32rem}.max-w-md{max-width:28rem}.max-w-xl{max-width:36rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}@keyframes ping{75%, 100%{transform:scale(2);opacity:0}}.animate-ping{animation:ping 1s cubic-bezier(0, 0, 0.2, 1) infinite}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-0\.5{gap:0.125rem}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-3\.5{gap:0.875rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-10 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(2.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(2.5rem * var(--tw-space-y-reverse))}.space-y-12 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(3rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(3rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.self-stretch{align-self:stretch}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-x-hidden{overflow-x:hidden}.scroll-smooth{scroll-behavior:smooth}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.whitespace-nowrap{white-space:nowrap}.whitespace-pre-line{white-space:pre-line}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}.rounded-sm{border-radius:0.125rem}.rounded-xl{border-radius:0.75rem}.rounded-br-lg{border-bottom-right-radius:0.5rem}.rounded-br-xl{border-bottom-right-radius:0.75rem}.rounded-tl-lg{border-top-left-radius:0.5rem}.rounded-tl-xl{border-top-left-radius:0.75rem}.rounded-tr-none{border-top-right-radius:0px}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-\[\#E10600\]\/30{border-color:rgb(225 6 0 / 0.3)}.border-\[\#E10600\]\/40{border-color:rgb(225 6 0 / 0.4)}.border-amber-500\/40{border-color:rgb(245 158 11 / 0.4)}.border-emerald-500\/30{border-color:rgb(16 185 129 / 0.3)}.border-emerald-800{--tw-border-opacity:1;border-color:rgb(6 95 70 / var(--tw-border-opacity, 1))}.border-emerald-900\/60{border-color:rgb(6 78 59 / 0.6)}.border-zinc-500\/60{border-color:rgb(113 113 122 / 0.6)}.border-zinc-500\/70{border-color:rgb(113 113 122 / 0.7)}.border-zinc-600{--tw-border-opacity:1;border-color:rgb(82 82 91 / var(--tw-border-opacity, 1))}.border-zinc-700{--tw-border-opacity:1;border-color:rgb(63 63 70 / var(--tw-border-opacity, 1))}.border-zinc-700\/80{border-color:rgb(63 63 70 / 0.8)}.border-zinc-800{--tw-border-opacity:1;border-color:rgb(39 39 42 / var(--tw-border-opacity, 1))}.border-zinc-800\/80{border-color:rgb(39 39 42 / 0.8)}.border-zinc-800\/90{border-color:rgb(39 39 42 / 0.9)}.bg-\[\#005C4B\]{--tw-bg-opacity:1;background-color:rgb(0 92 75 / var(--tw-bg-opacity, 1))}.bg-\[\#08080A\]{--tw-bg-opacity:1;background-color:rgb(8 8 10 / var(--tw-bg-opacity, 1))}.bg-\[\#09090B\]{--tw-bg-opacity:1;background-color:rgb(9 9 11 / var(--tw-bg-opacity, 1))}.bg-\[\#0B141A\]{--tw-bg-opacity:1;background-color:rgb(11 20 26 / var(--tw-bg-opacity, 1))}.bg-\[\#0D0D0D\]{--tw-bg-opacity:1;background-color:rgb(13 13 13 / var(--tw-bg-opacity, 1))}.bg-\[\#0D0D0D\]\/95{background-color:rgb(13 13 13 / 0.95)}.bg-\[\#121215\]{--tw-bg-opacity:1;background-color:rgb(18 18 21 / var(--tw-bg-opacity, 1))}.bg-\[\#121216\]{--tw-bg-opacity:1;background-color:rgb(18 18 22 / var(--tw-bg-opacity, 1))}.bg-\[\#141418\]{--tw-bg-opacity:1;background-color:rgb(20 20 24 / var(--tw-bg-opacity, 1))}.bg-\[\#141418\]\/95{background-color:rgb(20 20 24 / 0.95)}.bg-\[\#1F1F23\]{--tw-bg-opacity:1;background-color:rgb(31 31 35 / var(--tw-bg-opacity, 1))}.bg-\[\#202C33\]{--tw-bg-opacity:1;background-color:rgb(32 44 51 / var(--tw-bg-opacity, 1))}.bg-\[\#D8DCE0\]{--tw-bg-opacity:1;background-color:rgb(216 220 224 / var(--tw-bg-opacity, 1))}.bg-\[\#E10600\]{--tw-bg-opacity:1;background-color:rgb(225 6 0 / var(--tw-bg-opacity, 1))}.bg-\[\#E10600\]\/10{background-color:rgb(225 6 0 / 0.1)}.bg-\[\#E10600\]\/15{background-color:rgb(225 6 0 / 0.15)}.bg-\[\#E10600\]\/20{background-color:rgb(225 6 0 / 0.2)}.bg-\[\#E10600\]\/80{background-color:rgb(225 6 0 / 0.8)}.bg-amber-500\/15{background-color:rgb(245 158 11 / 0.15)}.bg-amber-500\/80{background-color:rgb(245 158 11 / 0.8)}.bg-black{--tw-bg-opacity:1;background-color:rgb(0 0 0 / var(--tw-bg-opacity, 1))}.bg-black\/60{background-color:rgb(0 0 0 / 0.6)}.bg-black\/70{background-color:rgb(0 0 0 / 0.7)}.bg-black\/80{background-color:rgb(0 0 0 / 0.8)}.bg-emerald-500\/15{background-color:rgb(16 185 129 / 0.15)}.bg-emerald-500\/20{background-color:rgb(16 185 129 / 0.2)}.bg-emerald-500\/80{background-color:rgb(16 185 129 / 0.8)}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-emerald-950\/80{background-color:rgb(2 44 34 / 0.8)}.bg-red-500\/80{background-color:rgb(239 68 68 / 0.8)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-zinc-700\/50{background-color:rgb(63 63 70 / 0.5)}.bg-zinc-800{--tw-bg-opacity:1;background-color:rgb(39 39 42 / var(--tw-bg-opacity, 1))}.bg-zinc-900{--tw-bg-opacity:1;background-color:rgb(24 24 27 / var(--tw-bg-opacity, 1))}.bg-zinc-900\/60{background-color:rgb(24 24 27 / 0.6)}.bg-zinc-900\/70{background-color:rgb(24 24 27 / 0.7)}.bg-zinc-900\/80{background-color:rgb(24 24 27 / 0.8)}.bg-zinc-900\/90{background-color:rgb(24 24 27 / 0.9)}.bg-zinc-950{--tw-bg-opacity:1;background-color:rgb(9 9 11 / var(--tw-bg-opacity, 1))}.bg-\[radial-gradient\(\#1f2c34_1px\2c transparent_1px\)\]{background-image:radial-gradient(#1f2c34 1px,transparent 1px)}.bg-gradient-to-b{background-image:linear-gradient(to bottom, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.bg-gradient-to-t{background-image:linear-gradient(to top, var(--tw-gradient-stops))}.from-\[\#0D0D0D\]{--tw-gradient-from:#0D0D0D var(--tw-gradient-from-position);--tw-gradient-to:rgb(13 13 13 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-\[\#19191D\]{--tw-gradient-from:#19191D var(--tw-gradient-from-position);--tw-gradient-to:rgb(25 25 29 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-\[\#E10600\]{--tw-gradient-from:#E10600 var(--tw-gradient-from-position);--tw-gradient-to:rgb(225 6 0 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-black\/90{--tw-gradient-from:rgb(0 0 0 / 0.9) var(--tw-gradient-from-position);--tw-gradient-to:rgb(0 0 0 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-zinc-900{--tw-gradient-from:#18181b var(--tw-gradient-from-position);--tw-gradient-to:rgb(24 24 27 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-\[\#0D0D0D\]\/90{--tw-gradient-to:rgb(13 13 13 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), rgb(13 13 13 / 0.9) var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-\[\#141417\]{--tw-gradient-to:rgb(20 20 23 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #141417 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-transparent{--tw-gradient-to:rgb(0 0 0 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), transparent var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-\[\#0D0D0D\]\/60{--tw-gradient-to:rgb(13 13 13 / 0.6) var(--tw-gradient-to-position)}.to-\[\#1F1214\]{--tw-gradient-to:#1F1214 var(--tw-gradient-to-position)}.to-\[\#8F0400\]{--tw-gradient-to:#8F0400 var(--tw-gradient-to-position)}.to-\[\#9A0400\]{--tw-gradient-to:#9A0400 var(--tw-gradient-to-position)}.to-black{--tw-gradient-to:#000 var(--tw-gradient-to-position)}.to-transparent{--tw-gradient-to:transparent var(--tw-gradient-to-position)}.object-cover{object-fit:cover}.object-center{object-position:center}.p-1{padding:0.25rem}.p-1\.5{padding:0.375rem}.p-2{padding:0.5rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-7{padding:1.75rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-7{padding-left:1.75rem;padding-right:1.75rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-10{padding-top:2.5rem;padding-bottom:2.5rem}.py-12{padding-top:3rem;padding-bottom:3rem}.py-14{padding-top:3.5rem;padding-bottom:3.5rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-1{padding-bottom:0.25rem}.pb-3{padding-bottom:0.75rem}.pb-4{padding-bottom:1rem}.pb-5{padding-bottom:1.25rem}.pb-8{padding-bottom:2rem}.pl-1{padding-left:0.25rem}.pt-1{padding-top:0.25rem}.pt-2{padding-top:0.5rem}.pt-4{padding-top:1rem}.pt-6{padding-top:1.5rem}.text-center{text-align:center}.font-display{font-family:"Exo 2", sans-serif}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.font-sans{font-family:Inter, sans-serif}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-\[8px\]{font-size:8px}.text-\[9px\]{font-size:9px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.italic{font-style:italic}.leading-\[1\.05\]{line-height:1.05}.leading-relaxed{line-height:1.625}.tracking-\[0\.2em\]{letter-spacing:0.2em}.tracking-tight{letter-spacing:-0.025em}.tracking-wide{letter-spacing:0.025em}.tracking-wider{letter-spacing:0.05em}.tracking-widest{letter-spacing:0.1em}.text-\[\#E10600\]{--tw-text-opacity:1;color:rgb(225 6 0 / var(--tw-text-opacity, 1))}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77 / var(--tw-text-opacity, 1))}.text-amber-400{--tw-text-opacity:1;color:rgb(251 191 36 / var(--tw-text-opacity, 1))}.text-amber-400\/90{color:rgb(251 191 36 / 0.9)}.text-black{--tw-text-opacity:1;color:rgb(0 0 0 / var(--tw-text-opacity, 1))}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-white\/90{color:rgb(255 255 255 / 0.9)}.text-zinc-100{--tw-text-opacity:1;color:rgb(244 244 245 / var(--tw-text-opacity, 1))}.text-zinc-200{--tw-text-opacity:1;color:rgb(228 228 231 / var(--tw-text-opacity, 1))}.text-zinc-300{--tw-text-opacity:1;color:rgb(212 212 216 / var(--tw-text-opacity, 1))}.text-zinc-400{--tw-text-opacity:1;color:rgb(161 161 170 / var(--tw-text-opacity, 1))}.text-zinc-500{--tw-text-opacity:1;color:rgb(113 113 122 / var(--tw-text-opacity, 1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.placeholder-zinc-500::placeholder{--tw-placeholder-opacity:1;color:rgb(113 113 122 / var(--tw-placeholder-opacity, 1))}.opacity-35{opacity:0.35}.opacity-80{opacity:0.8}.shadow{--tw-shadow:0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-inner{--tw-shadow:inset 0 2px 4px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:inset 0 2px 4px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[\#E10600\]\/20{--tw-shadow-color:rgb(225 6 0 / 0.2);--tw-shadow:var(--tw-shadow-colored)}.shadow-\[\#E10600\]\/25{--tw-shadow-color:rgb(225 6 0 / 0.25);--tw-shadow:var(--tw-shadow-colored)}.shadow-\[\#E10600\]\/30{--tw-shadow-color:rgb(225 6 0 / 0.3);--tw-shadow:var(--tw-shadow-colored)}.shadow-emerald-900\/30{--tw-shadow-color:rgb(6 78 59 / 0.3);--tw-shadow:var(--tw-shadow-colored)}.shadow-emerald-950{--tw-shadow-color:#022c22;--tw-shadow:var(--tw-shadow-colored)}.blur-3xl{--tw-blur:blur(64px);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur{--tw-backdrop-blur:blur(8px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.duration-500{transition-duration:500ms}.\[background-size\:16px_16px\]{background-size:16px 16px}.selection\:bg-\[\#E10600\] *::selection{--tw-bg-opacity:1;background-color:rgb(225 6 0 / var(--tw-bg-opacity, 1))}.selection\:text-white *::selection{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.selection\:bg-\[\#E10600\]::selection{--tw-bg-opacity:1;background-color:rgb(225 6 0 / var(--tw-bg-opacity, 1))}.selection\:text-white::selection{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:border-\[\#E10600\]\/60:hover{border-color:rgb(225 6 0 / 0.6)}.hover\:bg-\[\#19191E\]:hover{--tw-bg-opacity:1;background-color:rgb(25 25 30 / var(--tw-bg-opacity, 1))}.hover\:bg-\[\#E10600\]:hover{--tw-bg-opacity:1;background-color:rgb(225 6 0 / var(--tw-bg-opacity, 1))}.hover\:bg-\[\#c20500\]:hover{--tw-bg-opacity:1;background-color:rgb(194 5 0 / var(--tw-bg-opacity, 1))}.hover\:bg-\[\#c40500\]:hover{--tw-bg-opacity:1;background-color:rgb(196 5 0 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-500:hover{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.hover\:bg-zinc-200:hover{--tw-bg-opacity:1;background-color:rgb(228 228 231 / var(--tw-bg-opacity, 1))}.hover\:bg-zinc-700:hover{--tw-bg-opacity:1;background-color:rgb(63 63 70 / var(--tw-bg-opacity, 1))}.hover\:bg-zinc-800:hover{--tw-bg-opacity:1;background-color:rgb(39 39 42 / var(--tw-bg-opacity, 1))}.hover\:bg-zinc-900:hover{--tw-bg-opacity:1;background-color:rgb(24 24 27 / var(--tw-bg-opacity, 1))}.hover\:text-\[\#E10600\]:hover{--tw-text-opacity:1;color:rgb(225 6 0 / var(--tw-text-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.focus\:border-\[\#E10600\]:focus{--tw-border-opacity:1;border-color:rgb(225 6 0 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.group:hover .group-hover\:scale-105{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@media (min-width: 640px){.sm\:inline{display:inline}.sm\:inline-flex{display:inline-flex}.sm\:w-auto{width:auto}.sm\:flex-initial{flex:0 1 auto}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-end{align-items:flex-end}.sm\:items-center{align-items:center}.sm\:self-auto{align-self:auto}.sm\:p-5{padding:1.25rem}.sm\:p-8{padding:2rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:px-8{padding-left:2rem;padding-right:2rem}.sm\:py-20{padding-top:5rem;padding-bottom:5rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-5xl{font-size:3rem;line-height:1}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width: 768px){.md\:col-span-5{grid-column:span 5 / span 5}.md\:col-span-7{grid-column:span 7 / span 7}.md\:flex{display:flex}.md\:hidden{display:none}.md\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.md\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:text-left{text-align:left}}@media (min-width: 1024px){.lg\:col-span-4{grid-column:span 4 / span 4}.lg\:col-span-5{grid-column:span 5 / span 5}.lg\:col-span-6{grid-column:span 6 / span 6}.lg\:col-span-7{grid-column:span 7 / span 7}.lg\:col-span-8{grid-column:span 8 / span 8}.lg\:block{display:block}.lg\:w-auto{width:auto}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.lg\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.lg\:flex-row{flex-direction:row}.lg\:items-center{align-items:center}.lg\:px-8{padding-left:2rem;padding-right:2rem}.lg\:py-16{padding-top:4rem;padding-bottom:4rem}.lg\:text-6xl{font-size:3.75rem;line-height:1}}</style></head>
+<body class="bg-[#09090B] text-zinc-100 font-sans antialiased selection:bg-[#E10600] selection:text-white">
+
+  <!-- ===================================================================== -->
+  <!-- BARRA SUPERIOR DE CONTROLE DO ESTÚDIO / APRESENTAÇÃO                  -->
+  <!-- ===================================================================== -->
+  <header class="no-print sticky top-0 z-50 bg-[#0D0D0D]/95 backdrop-blur-md border-b border-zinc-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <div class="w-2.5 h-8 bg-[#E10600] fortal-slash"></div>
+        <div>
+          <span class="text-[10px] uppercase tracking-[0.2em] text-zinc-400 block font-semibold">Apresentação Executiva &amp; UI/UX</span>
+          <h1 class="font-display italic font-extrabold text-sm sm:text-base tracking-wide text-white uppercase">
+            PROJETO DIGITAL <span class="text-[#E10600]">//</span> FORTAL REBOQUES
+          </h1>
+        </div>
+      </div>
+
+      <!-- Alternador rápido entre Seções da Apresentação -->
+      <nav class="hidden md:flex items-center bg-zinc-900/90 p-1 rounded-lg border border-zinc-800">
+        <button onclick="switchMainView('proposta')" id="tab-proposta" class="px-4 py-1.5 rounded-md text-xs font-semibold uppercase tracking-wider transition-all shadow-[#E10600]/20 bg-[#E10600] text-white shadow-lg">
+          1. Proposta Comercial
+        </button>
+        <button onclick="switchMainView('prototipo')" id="tab-prototipo" class="px-4 py-1.5 rounded-md text-xs font-semibold uppercase tracking-wider transition-all hover:text-white flex items-center gap-2 text-zinc-400">
+          <span>2. Protótipo Beta Interativo</span>
+          <span class="px-1.5 py-0.5 text-[9px] bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 rounded">AO VIVO</span>
+        </button>
+        <button onclick="switchMainView('arquitetura')" id="tab-arquitetura" class="px-4 py-1.5 rounded-md text-xs font-semibold uppercase tracking-wider transition-all hover:text-white text-zinc-400">
+          3. Direção de Arte &amp; Fluxo
+        </button>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button onclick="window.print()" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-xs font-medium text-zinc-200 transition">
+          <svg class="w-4 h-4 text-[#E10600]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path></svg>
+          Imprimir / Salvar PDF
+        </button>
+        <button onclick="switchMainView('prototipo')" class="md:hidden px-3 py-2 rounded-lg bg-[#E10600] text-xs font-bold uppercase tracking-wider text-white">
+          Ver Protótipo
+        </button>
+      </div>
+    </div>
+
+    <!-- Navegação Mobile Secundária -->
+    <div class="flex md:hidden border-t border-zinc-800 bg-zinc-950 px-3 py-2 gap-1 overflow-x-auto">
+      <button onclick="switchMainView('proposta')" id="mob-tab-proposta" class="flex-1 py-1.5 px-2 rounded text-[11px] font-bold uppercase whitespace-nowrap bg-[#E10600] text-white">Proposta</button>
+      <button onclick="switchMainView('prototipo')" id="mob-tab-prototipo" class="flex-1 py-1.5 px-2 rounded text-[11px] font-bold uppercase whitespace-nowrap text-zinc-400">Protótipo Beta</button>
+      <button onclick="switchMainView('arquitetura')" id="mob-tab-arquitetura" class="flex-1 py-1.5 px-2 rounded text-[11px] font-bold uppercase whitespace-nowrap text-zinc-400">Branding &amp; Fluxo</button>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- CAPA EXECUTIVA DA APRESENTAÇÃO                                        -->
+  <!-- ===================================================================== -->
+  <section class="relative overflow-hidden border-b border-zinc-800/80 brushed-steel-bg">
+    <!-- Linhas diagonais decorativas fiéis ao logotipo -->
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#E10600]/10 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute top-0 right-12 w-2 h-full bg-[#E10600]/80 fortal-slash hidden lg:block"></div>
+    <div class="absolute top-0 right-16 w-1 h-full bg-zinc-700/50 fortal-slash hidden lg:block"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-8 space-y-5">
+          <div class="inline-flex items-center gap-2.5 px-3 py-1 rounded-full bg-zinc-900/90 border border-zinc-700/80">
+            <span class="w-2 h-2 rounded-full bg-[#E10600] animate-pulse"></span>
+            <span class="text-xs font-semibold uppercase tracking-widest text-zinc-300">Proposta Técnica &amp; Comercial • Solução Digital de Alta Conversão</span>
+          </div>
+
+          <h2 class="font-display italic font-black text-3xl sm:text-5xl lg:text-6xl uppercase tracking-tight leading-[1.05]">
+            <span class="text-white block">PRESENÇA DIGITAL DE</span>
+            <span class="brushed-steel-text block">ALTO IMPACTO &amp; CONVERSÃO</span>
+          </h2>
+
+          <p class="text-zinc-300 text-base sm:text-lg max-w-2xl leading-relaxed">
+            Projeto estratégico de <strong class="text-white">Landing Page Orientada à Resposta Rápida</strong> desenvolvido sob medida para a <strong class="text-white">Fortal Reboques</strong>, traduzindo a força mecânica da sua marca em solicitações imediatas via WhatsApp.
+          </p>
+
+          <div class="pt-2 flex flex-wrap items-center gap-4">
+            <button onclick="switchMainView('prototipo')" class="px-6 py-3.5 rounded-lg bg-[#E10600] hover:bg-[#c40500] text-white font-display italic font-extrabold uppercase tracking-wider text-sm transition shadow-lg shadow-[#E10600]/25 flex items-center gap-2.5">
+              <span>Explorar Protótipo Beta Interativo</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+            </button>
+            <button onclick="switchMainView('proposta')" class="px-6 py-3.5 rounded-lg bg-zinc-900/90 hover:bg-zinc-800 border border-zinc-700 text-zinc-200 font-semibold text-sm transition">
+              Ler Escopo e Investimento
+            </button>
+          </div>
+        </div>
+
+        <!-- Card de Identidade Extraída do Cliente -->
+        <div class="lg:col-span-4">
+          <div class="bg-[#0D0D0D] border border-zinc-800 rounded-2xl p-6 shadow-2xl relative overflow-hidden">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-[11px] uppercase tracking-widest text-zinc-400 font-semibold">Cliente / Marca</span>
+              <span class="text-[11px] px-2 py-0.5 rounded bg-zinc-900 text-zinc-400 border border-zinc-800">Identidade Validada</span>
+            </div>
+
+            <!-- Recriação fiel da assinatura visual Fortal Reboques -->
+            <div class="bg-black border border-zinc-800 rounded-xl p-5 flex flex-col items-center justify-center mb-5 relative overflow-hidden">
+              <div class="border border-zinc-500/60 bg-gradient-to-b from-zinc-900 to-black px-5 py-2.5 rounded-tl-xl rounded-br-xl shadow-inner fortal-slash">
+                <span class="font-display italic font-black text-3xl tracking-wider brushed-steel-text block fortal-unslash">FORTAL</span>
+              </div>
+              <div class="flex items-center gap-1.5 mt-1.5 w-full justify-center">
+                <div class="flex gap-1 fortal-slash">
+                  <span class="w-2.5 h-2 bg-[#E10600]"></span>
+                  <span class="w-1.5 h-2 bg-[#E10600]"></span>
+                  <span class="w-1.5 h-2 bg-[#E10600]"></span>
+                  <span class="w-10 h-2 bg-[#E10600]"></span>
+                </div>
+                <div class="bg-gradient-to-b from-[#E10600] to-[#8F0400] px-3 py-0.5 rounded-sm fortal-slash shadow">
+                  <span class="font-display italic font-extrabold text-xs tracking-widest text-white block fortal-unslash">REBOQUES</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Paleta cromática extraída -->
+            <div class="space-y-2">
+              <span class="text-[11px] uppercase tracking-wider text-zinc-400 font-semibold block">Sistema Cromático Aplicado</span>
+              <div class="grid grid-cols-4 gap-2">
+                <div class="bg-zinc-900 p-2 rounded-lg border border-zinc-800 text-center">
+                  <div class="w-full h-5 rounded bg-[#0D0D0D] border border-zinc-700 mb-1"></div>
+                  <span class="text-[10px] font-mono text-zinc-400">#0D0D0D</span>
+                </div>
+                <div class="bg-zinc-900 p-2 rounded-lg border border-zinc-800 text-center">
+                  <div class="w-full h-5 rounded bg-[#1F1F23] border border-zinc-700 mb-1"></div>
+                  <span class="text-[10px] font-mono text-zinc-400">#1F1F23</span>
+                </div>
+                <div class="bg-zinc-900 p-2 rounded-lg border border-zinc-800 text-center">
+                  <div class="w-full h-5 rounded bg-[#E10600] mb-1"></div>
+                  <span class="text-[10px] font-mono text-zinc-300">#E10600</span>
+                </div>
+                <div class="bg-zinc-900 p-2 rounded-lg border border-zinc-800 text-center">
+                  <div class="w-full h-5 rounded bg-[#D8DCE0] mb-1"></div>
+                  <span class="text-[10px] font-mono text-zinc-300">#D8DCE0</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 1: PROPOSTA COMERCIAL COMPLETA (13 TÓPICOS ESTRUTURADOS)         -->
+  <!-- ===================================================================== -->
+  <main id="view-proposta" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-12">
+
+    <!-- 1 & 2. Conceito e Objetivos -->
+    <div class="grid lg:grid-cols-2 gap-8">
+      <div class="bg-[#121215] border border-zinc-800/90 rounded-2xl p-7 space-y-4">
+        <div class="flex items-center gap-3">
+          <span class="w-8 h-8 rounded-lg bg-[#E10600]/15 border border-[#E10600]/40 text-[#E10600] font-display font-bold flex items-center justify-center text-sm">01</span>
+          <h3 class="font-display italic font-bold text-xl uppercase text-white">Apresentação e Conceito do Projeto</h3>
+        </div>
+        <p class="text-zinc-300 text-sm leading-relaxed">
+          No segmento de reboques e assistência veicular, o cliente que acessa o site geralmente está em uma situação de urgência, imprevisto mecânico ou necessidade logística imediata. Cada segundo de navegação confusa representa uma chamada perdida para a concorrência.
+        </p>
+        <p class="text-zinc-300 text-sm leading-relaxed">
+          Este projeto propõe a criação de uma <strong>Landing Page de Alta Conversão</strong> para a <strong>Fortal Reboques</strong>, unindo a estética robusta do universo automotivo e metalmecânico (preto carbono, aço escovado e vermelho de sinalização) a uma arquitetura de informação direta, projetada para transformar visitantes em atendimentos iniciados no WhatsApp em poucos cliques.
+        </p>
+      </div>
+
+      <div class="bg-[#121215] border border-zinc-800/90 rounded-2xl p-7 space-y-4">
+        <div class="flex items-center gap-3">
+          <span class="w-8 h-8 rounded-lg bg-[#E10600]/15 border border-[#E10600]/40 text-[#E10600] font-display font-bold flex items-center justify-center text-sm">02</span>
+          <h3 class="font-display italic font-bold text-xl uppercase text-white">Objetivos da Landing Page</h3>
+        </div>
+        <ul class="space-y-2.5 text-sm text-zinc-300">
+          <li class="flex items-start gap-2.5">
+            <span class="text-[#E10600] font-bold mt-0.5">▸</span>
+            <span><strong>Acelerar a solicitação de atendimento:</strong> Eliminar barreiras entre a necessidade do motorista e o contato direto com a central da Fortal Reboques.</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="text-[#E10600] font-bold mt-0.5">▸</span>
+            <span><strong>Qualificar o chamado antes do contato:</strong> Capturar origem, destino, tipo de veículo e ocorrência em um fluxo guiado, entregando a mensagem pronta no WhatsApp.</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="text-[#E10600] font-bold mt-0.5">▸</span>
+            <span><strong>Transmitir autoridade e confiança:</strong> Reforçar a identidade visual oficial da marca com layout moderno, responsivo e superior ao padrão informal do mercado.</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="text-[#E10600] font-bold mt-0.5">▸</span>
+            <span><strong>Maximizar desempenho em dispositivos móveis:</strong> Experiência <em>Mobile-First</em> pensada para motoristas na via utilizando smartphones.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 3 & 4. Solução Digital Proposta e Funcionalidades -->
+    <div class="bg-[#121215] border border-zinc-800/90 rounded-2xl p-7 sm:p-8 space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-zinc-800 pb-5">
+        <div class="flex items-center gap-3">
+          <span class="w-8 h-8 rounded-lg bg-[#E10600]/15 border border-[#E10600]/40 text-[#E10600] font-display font-bold flex items-center justify-center text-sm">03 &amp; 04</span>
+          <div>
+            <h3 class="font-display italic font-bold text-xl uppercase text-white">Solução Digital Proposta &amp; Funcionalidades</h3>
+            <p class="text-xs text-zinc-400">Arquitetura modular dividida em 10 seções estratégicas de conversão</p>
+          </div>
+        </div>
+        <button onclick="switchMainView('prototipo')" class="px-4 py-2 rounded-lg bg-[#E10600]/15 hover:bg-[#E10600] text-[#E10600] hover:text-white border border-[#E10600]/40 text-xs font-bold uppercase tracking-wider transition">
+          Ver na Prática no Protótipo →
+        </button>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="p-4 rounded-xl bg-zinc-900/70 border border-zinc-800/80">
+          <span class="text-[11px] font-mono text-[#E10600] font-bold">SEÇÃO 01 &amp; 02</span>
+          <h4 class="font-bold text-white text-sm mt-1">Header Fixo &amp; Hero de Impacto</h4>
+          <p class="text-xs text-zinc-400 mt-1.5 leading-relaxed">Cabeçalho limpo com assinatura metálica Fortal Reboques, menu de acesso rápido e botão de chamada imediata sobre destaque fotográfico de operação.</p>
+        </div>
+        <div class="p-4 rounded-xl bg-zinc-900/70 border border-zinc-800/80">
+          <span class="text-[11px] font-mono text-[#E10600] font-bold">SEÇÃO 03</span>
+          <h4 class="font-bold text-white text-sm mt-1">Triagem Inteligente para WhatsApp</h4>
+          <p class="text-xs text-zinc-400 mt-1.5 leading-relaxed">Formulário estruturado (nome, telefone, origem, destino, veículo e ocorrência) que formata automaticamente um resumo organizado para envio direto ao WhatsApp comercial.</p>
+        </div>
+        <div class="p-4 rounded-xl bg-zinc-900/70 border border-zinc-800/80">
+          <span class="text-[11px] font-mono text-[#E10600] font-bold">SEÇÃO 04</span>
+          <h4 class="font-bold text-white text-sm mt-1">Simulador Conceitual de Atendimento</h4>
+          <p class="text-xs text-zinc-400 mt-1.5 leading-relaxed">Ferramenta interativa para o visitante selecionar trajeto e porte do veículo, gerando uma solicitação de cotação pré-estruturada sem exibir preços fictícios.</p>
+        </div>
+        <div class="p-4 rounded-xl bg-zinc-900/70 border border-zinc-800/80">
+          <span class="text-[11px] font-mono text-[#E10600] font-bold">SEÇÃO 05 &amp; 06</span>
+          <h4 class="font-bold text-white text-sm mt-1">Catálogo de Serviços &amp; Pilares</h4>
+          <p class="text-xs text-zinc-400 mt-1.5 leading-relaxed">Cards visuais de alta legibilidade apresentando as modalidades de reboque e assistência, acompanhados de pilares operacionais configuráveis conforme dados da empresa.</p>
+        </div>
+        <div class="p-4 rounded-xl bg-zinc-900/70 border border-zinc-800/80">
+          <span class="text-[11px] font-mono text-[#E10600] font-bold">SEÇÃO 07 &amp; 08</span>
+          <h4 class="font-bold text-white text-sm mt-1">Cobertura Regional &amp; Galeria Real</h4>
+          <p class="text-xs text-zinc-400 mt-1.5 leading-relaxed">Mapeamento visual das áreas atendidas e vitrine fotográfica preparada para receber as fotos reais da frota e equipamentos da Fortal Reboques.</p>
+        </div>
+        <div class="p-4 rounded-xl bg-zinc-900/70 border border-zinc-800/80">
+          <span class="text-[11px] font-mono text-[#E10600] font-bold">SEÇÃO 09 &amp; 10</span>
+          <h4 class="font-bold text-white text-sm mt-1">CTA de Fechamento &amp; Footer Completo</h4>
+          <p class="text-xs text-zinc-400 mt-1.5 leading-relaxed">Bloco final de conversão rápida com botão flutuante de WhatsApp e rodapé institucional com dados comerciais, canais de contato e localização.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5. Destaque da Demonstração Beta -->
+    <div class="bg-gradient-to-r from-[#19191D] via-[#141417] to-[#1F1214] border border-[#E10600]/40 rounded-2xl p-7 sm:p-8 flex flex-col lg:flex-row items-center justify-between gap-6">
+      <div class="space-y-2 max-w-2xl">
+        <div class="flex items-center gap-2">
+          <span class="w-7 h-7 rounded bg-[#E10600] text-white font-display font-bold flex items-center justify-center text-xs">05</span>
+          <span class="text-xs font-bold uppercase tracking-widest text-[#E10600]">Demonstração Visual do Projeto (Versão Beta)</span>
+        </div>
+        <h3 class="font-display italic font-extrabold text-2xl text-white uppercase">Visualize e teste o site antes mesmo do desenvolvimento final</h3>
+        <p class="text-sm text-zinc-300 leading-relaxed">
+          Preparamos um <strong>Protótipo Interativo de Alta Fidelidade</strong> com alternância entre visualização <strong>Desktop</strong> e <strong>Mobile</strong>, além de simulação funcional do formulário e do gerador de mensagem para WhatsApp.
+        </p>
+      </div>
+      <button onclick="switchMainView('prototipo')" class="w-full lg:w-auto shrink-0 px-7 py-4 rounded-xl bg-[#E10600] hover:bg-[#c20500] text-white font-display italic font-black uppercase tracking-wider text-sm shadow-xl shadow-[#E10600]/25 transition">
+        Abrir Demonstração Beta Interativa
+      </button>
+    </div>
+
+    <!-- 6 & 7. Tecnologias Previstas e Etapas de Desenvolvimento -->
+    <div class="grid lg:grid-cols-12 gap-8">
+      <div class="lg:col-span-5 bg-[#121215] border border-zinc-800/90 rounded-2xl p-7 space-y-4">
+        <div class="flex items-center gap-3">
+          <span class="w-8 h-8 rounded-lg bg-[#E10600]/15 border border-[#E10600]/40 text-[#E10600] font-display font-bold flex items-center justify-center text-sm">06</span>
+          <h3 class="font-display italic font-bold text-xl uppercase text-white">Tecnologias Previstas</h3>
+        </div>
+        <p class="text-xs text-zinc-400">Stack moderna focada em velocidade de carregamento, SEO local e estabilidade (a confirmar conforme infraestrutura de hospedagem):</p>
+        <div class="space-y-3 pt-1">
+          <div class="p-3 rounded-lg bg-zinc-900 border border-zinc-800 flex items-center justify-between">
+            <span class="text-xs font-semibold text-white">Front-end Responsivo</span>
+            <span class="text-xs font-mono text-zinc-400">HTML5 / CSS3 / Tailwind / JS</span>
+          </div>
+          <div class="p-3 rounded-lg bg-zinc-900 border border-zinc-800 flex items-center justify-between">
+            <span class="text-xs font-semibold text-white">Integração de Atendimento</span>
+            <span class="text-xs font-mono text-zinc-400">API Click-to-WhatsApp Dinâmica</span>
+          </div>
+          <div class="p-3 rounded-lg bg-zinc-900 border border-zinc-800 flex items-center justify-between">
+            <span class="text-xs font-semibold text-white">Performance &amp; SEO Técnico</span>
+            <span class="text-xs font-mono text-zinc-400">Meta Tags / Schema Local / Otimização</span>
+          </div>
+          <div class="p-3 rounded-lg bg-zinc-900 border border-zinc-800 flex items-center justify-between">
+            <span class="text-xs font-semibold text-white">Hospedagem &amp; Domínio</span>
+            <span class="text-xs font-mono text-amber-400/90">[A definir com o cliente]</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 bg-[#121215] border border-zinc-800/90 rounded-2xl p-7 space-y-4">
+        <div class="flex items-center gap-3">
+          <span class="w-8 h-8 rounded-lg bg-[#E10600]/15 border border-[#E10600]/40 text-[#E10600] font-display font-bold flex items-center justify-center text-sm">07</span>
+          <h3 class="font-display italic font-bold text-xl uppercase text-white">Etapas de Desenvolvimento</h3>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-3.5 pt-1">
+          <div class="p-4 rounded-xl bg-zinc-900/80 border border-zinc-800">
+            <span class="text-[11px] font-bold text-[#E10600] uppercase">Etapa 01 • Briefing &amp; Materiais</span>
+            <p class="text-xs text-zinc-300 mt-1">Recebimento das fotos reais da frota, lista oficial de serviços, regiões atendidas, telefones e textos institucionais.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-zinc-900/80 border border-zinc-800">
+            <span class="text-[11px] font-bold text-[#E10600] uppercase">Etapa 02 • UI/UX &amp; Copywriting</span>
+            <p class="text-xs text-zinc-300 mt-1">Refinamento do layout aprovado na versão Beta com aplicação do conteúdo real e validação visual pelo cliente.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-zinc-900/80 border border-zinc-800">
+            <span class="text-[11px] font-bold text-[#E10600] uppercase">Etapa 03 • Desenvolvimento &amp; Integração</span>
+            <p class="text-xs text-zinc-300 mt-1">Codificação responsiva, configuração do formulário inteligente para WhatsApp e otimização de velocidade.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-zinc-900/80 border border-zinc-800">
+            <span class="text-[11px] font-bold text-[#E10600] uppercase">Etapa 04 • Homologação &amp; Publicação</span>
+            <p class="text-xs text-zinc-300 mt-1">Testes em smartphones e computadores, conexão ao domínio oficial e entrega final do ambiente no ar.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 8, 9, 10, 11 & 12. Condições Comerciais Editáveis (Sem inventar valores/prazos) -->
+    <div class="bg-[#121215] border border-zinc-800/90 rounded-2xl p-7 sm:p-8 space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-zinc-800 pb-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-[#E10600]">Condições Comerciais &amp; Escopo Formal</span>
+          <h3 class="font-display italic font-bold text-xl uppercase text-white mt-0.5">Prazos, Investimento, Entregáveis e Suporte</h3>
+        </div>
+        <span class="text-[11px] text-zinc-400 bg-zinc-900 px-3 py-1.5 rounded-lg border border-zinc-800">
+          ✎ Campos tracejados são editáveis diretamente nesta tela antes da impressão/PDF
+        </span>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-5">
+        <!-- 08. Prazo Estimado -->
+        <div class="p-5 rounded-xl bg-zinc-900/90 border border-zinc-800 space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold text-[#E10600] uppercase">08. Prazo Estimado</span>
+            <span class="text-[10px] text-zinc-500">Editável</span>
+          </div>
+          <div contenteditable="true" class="p-3 rounded-lg bg-black/60 border border-dashed border-zinc-600 text-sm text-white font-semibold focus:border-[#E10600] focus:outline-none">5 dias <br></div>
+          <p class="text-[11px] text-zinc-400">Contado a partir do envio completo das fotos, dados de contato e aprovação formal.</p>
+        </div>
+
+        <!-- 09. Investimento -->
+        <div class="p-5 rounded-xl bg-zinc-900/90 border border-zinc-800 space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold text-[#E10600] uppercase">09. Investimento</span>
+            <span class="text-[10px] text-zinc-500">Editável</span>
+          </div>
+          <div contenteditable="true" class="p-3 rounded-lg bg-black/60 border border-dashed border-zinc-600 text-sm text-white font-semibold focus:border-[#E10600] focus:outline-none">
+            R$ 550
+          </div>
+          <p class="text-[11px] text-zinc-400">Não inclui custos de terceiros (registro de domínio anual e hospedagem), salvo acordo expresso.</p>
+        </div>
+
+        <!-- 10. Condições de Pagamento -->
+        <div class="p-5 rounded-xl bg-zinc-900/90 border border-zinc-800 space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold text-[#E10600] uppercase">10. Condições de Pagamento</span>
+            <span class="text-[10px] text-zinc-500">Editável</span>
+          </div>
+          <div contenteditable="true" class="p-3 rounded-lg bg-black/60 border border-dashed border-zinc-600 text-sm text-white font-semibold focus:border-[#E10600] focus:outline-none">50/50<br></div>
+          <p class="text-[11px] text-zinc-400">Condições comerciais sujeitas à validade desta proposta.</p>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-5 pt-2">
+        <!-- 11. Entregáveis -->
+        <div class="p-5 rounded-xl bg-zinc-900/60 border border-zinc-800 space-y-3">
+          <span class="text-xs font-bold text-[#E10600] uppercase block">11. Entregáveis Inclusos no Projeto</span>
+          <ul class="space-y-2 text-xs text-zinc-300">
+            <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> Design exclusivo alinhado à identidade visual oficial da Fortal Reboques;</li>
+            <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> Landing Page 100% responsiva (Desktop, Tablet e Smartphone);</li>
+            <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> Formulário de solicitação rápida com formatação automática para WhatsApp;</li>
+            <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> Simulador conceitual de atendimento integrado ao fluxo de contato;</li>
+            <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> Código-fonte estruturado, otimização básica de SEO local e publicação em produção.</li>
+          </ul>
+        </div>
+
+        <!-- 12. Suporte e Manutenção -->
+        <div class="p-5 rounded-xl bg-zinc-900/60 border border-zinc-800 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold text-[#E10600] uppercase">12. Suporte e Manutenção</span>
+            <span class="text-[10px] text-zinc-500">Editável</span>
+          </div>
+          <div contenteditable="true" class="p-3.5 rounded-lg bg-black/60 border border-dashed border-zinc-600 text-xs text-zinc-200 leading-relaxed focus:border-[#E10600] focus:outline-none">2 meses gratuitos<br></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 13. Aprovação do Projeto -->
+    <div class="bg-[#0D0D0D] border border-zinc-800 rounded-2xl p-7 sm:p-8 space-y-6">
+      <div class="flex items-center gap-3">
+        <span class="w-8 h-8 rounded-lg bg-[#E10600] text-white font-display font-bold flex items-center justify-center text-sm">13</span>
+        <div>
+          <h3 class="font-display italic font-bold text-xl uppercase text-white">Aprovação da Proposta &amp; Início do Projeto</h3>
+          <p class="text-xs text-zinc-400">Formalização de aceite para início imediato do cronograma</p>
+        </div>
+      </div>
+
+      <div class="grid sm:grid-cols-3 gap-4 text-xs">
+        <div class="p-4 rounded-xl bg-zinc-900/70 border border-zinc-800">
+          <span class="text-zinc-500 block mb-1">Cliente / Contratante</span>
+          <div contenteditable="true" class="font-semibold text-white border-b border-dashed border-zinc-700 pb-1">Fortal Reboques</div>
+        </div>
+        <div class="p-4 rounded-xl bg-zinc-900/70 border border-zinc-800">
+          <span class="text-zinc-500 block mb-1">Responsável pela Aprovação</span>
+          <div contenteditable="true" class="font-semibold text-zinc-300 border-b border-dashed border-zinc-700 pb-1">Leo<br></div>
+        </div>
+        <div class="p-4 rounded-xl bg-zinc-900/70 border border-zinc-800">
+          <span class="text-zinc-500 block mb-1">Data / Validade da Proposta</span>
+          <div contenteditable="true" class="font-semibold text-zinc-300 border-b border-dashed border-zinc-700 pb-1">2 dias<br></div>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2 border-t border-zinc-800/80">
+        <p class="text-xs text-zinc-400">
+          Ao aprovar esta proposta, iniciaremos a coleta dos materiais oficiais para transformar a Versão Beta no site definitivo da Fortal Reboques.
+        </p>
+        <button onclick="openApprovalModal()" class="w-full sm:w-auto px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs uppercase tracking-wider transition shadow-lg shadow-emerald-900/30">
+          Simular Aceite Formal da Proposta
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 2: PROTÓTIPO BETA INTERATIVO DE ALTA FIDELIDADE (DESKTOP/MOBILE) -->
+  <!-- ===================================================================== -->
+  <section id="view-prototipo" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6 hidden">
+
+    <!-- Barra de Controle do Protótipo Beta -->
+    <div class="bg-[#121215] border border-zinc-800 rounded-2xl p-4 sm:p-5 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4">
+      <div class="space-y-1">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="px-2.5 py-0.5 rounded bg-amber-500/15 border border-amber-500/40 text-amber-300 text-[11px] font-bold uppercase tracking-wider">
+            PRÉVIA CONCEITUAL / VERSÃO BETA
+          </span>
+          <span class="text-xs text-zinc-400">Representação visual interativa sujeita a ajustes após aprovação</span>
+        </div>
+        <h3 class="font-display italic font-bold text-lg text-white uppercase">
+          Simulação da Landing Page Oficial — Fortal Reboques
+        </h3>
+      </div>
+
+      <!-- Seletor de Viewport (Desktop vs Mobile) -->
+      <div class="flex items-center gap-2 bg-black p-1.5 rounded-xl border border-zinc-800 self-stretch sm:self-auto">
+        <button onclick="setPreviewDevice('desktop')" id="btn-device-desktop" class="flex-1 sm:flex-initial flex items-center justify-center gap-2 px-4 py-2 rounded-lg text-xs font-bold uppercase tracking-wider bg-[#E10600] text-white transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+          <span>Desktop (100%)</span>
+        </button>
+        <button onclick="setPreviewDevice('mobile')" id="btn-device-mobile" class="flex-1 sm:flex-initial flex items-center justify-center gap-2 px-4 py-2 rounded-lg text-xs font-bold uppercase tracking-wider text-zinc-400 hover:text-white transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+          <span>Mobile (390px)</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- MOLDURA DO NAVEGADOR / DISPOSITIVO SIMULADO -->
+    <div id="preview-wrapper" class="mx-auto transition-all duration-300 w-full">
+      <div class="bg-[#0D0D0D] border-2 border-zinc-800 rounded-2xl shadow-2xl overflow-hidden">
+
+        <!-- Barra de Título do Browser Simulado -->
+        <div class="bg-zinc-900 border-b border-zinc-800 px-4 py-2.5 flex items-center justify-between gap-3">
+          <div class="flex items-center gap-1.5">
+            <span class="w-3 h-3 rounded-full bg-red-500/80"></span>
+            <span class="w-3 h-3 rounded-full bg-amber-500/80"></span>
+            <span class="w-3 h-3 rounded-full bg-emerald-500/80"></span>
+          </div>
+          <div class="flex-1 max-w-md bg-black/80 border border-zinc-800 rounded-md px-3 py-1 text-[11px] font-mono text-zinc-400 text-center truncate">
+            https://www.fortalreboques.com.br <span class="text-amber-400">[PRÉVIA BETA]</span>
+          </div>
+          <span class="text-[10px] uppercase font-bold text-zinc-500 hidden sm:inline">UI High-Fidelity</span>
+        </div>
+
+        <!-- =============================================================== -->
+        <!-- CONTEÚDO INTERNO DA LANDING PAGE FORTAL REBOQUES (10 SEÇÕES)    -->
+        <!-- =============================================================== -->
+        <div id="landing-canvas" class="bg-[#0D0D0D] text-white overflow-x-hidden">
+
+          <!-- SEÇÃO 01: HEADER / NAVEGAÇÃO -->
+          <div class="bg-[#0D0D0D]/95 border-b border-zinc-800/90 px-4 sm:px-8 py-3.5 sticky top-0 z-30">
+            <div class="max-w-6xl mx-auto flex items-center justify-between gap-4">
+              <!-- Logotipo Fortal Reboques -->
+              <a href="#lp-hero" class="flex flex-col items-start group">
+                <div class="border border-zinc-500/70 bg-gradient-to-b from-zinc-900 to-black px-3 py-1 rounded-tl-lg rounded-br-lg fortal-slash">
+                  <span class="font-display italic font-black text-lg sm:text-xl tracking-wider brushed-steel-text block fortal-unslash">FORTAL</span>
+                </div>
+                <div class="flex items-center gap-1 mt-0.5 pl-1">
+                  <div class="flex gap-0.5 fortal-slash">
+                    <span class="w-1.5 h-1 bg-[#E10600]"></span>
+                    <span class="w-1 h-1 bg-[#E10600]"></span>
+                    <span class="w-5 h-1 bg-[#E10600]"></span>
+                  </div>
+                  <div class="bg-[#E10600] px-1.5 py-0.2 rounded-xs fortal-slash">
+                    <span class="font-display italic font-extrabold text-[8px] tracking-widest text-white block fortal-unslash">REBOQUES</span>
+                  </div>
+                </div>
+              </a>
+
+              <!-- Menu Desktop (oculta no modo mobile simulado) -->
+              <nav id="lp-desktop-nav" class="hidden md:flex items-center gap-6 text-xs font-semibold uppercase tracking-wider text-zinc-300">
+                <a href="#lp-solicitacao" class="hover:text-[#E10600] transition">Solicitar</a>
+                <a href="#lp-simulador" class="hover:text-[#E10600] transition">Simulador</a>
+                <a href="#lp-servicos" class="hover:text-[#E10600] transition">Serviços</a>
+                <a href="#lp-cobertura" class="hover:text-[#E10600] transition">Área de Atendimento</a>
+                <a href="#lp-galeria" class="hover:text-[#E10600] transition">Frota</a>
+              </nav>
+
+              <!-- Botão CTA Header -->
+              <div class="flex items-center gap-2">
+                <a href="#lp-solicitacao" class="px-4 py-2 rounded-lg bg-[#E10600] hover:bg-[#c20500] text-white font-display italic font-extrabold text-xs uppercase tracking-wider transition shadow-md shadow-[#E10600]/30">
+                  Solicitar Reboque
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- SEÇÃO 02: HERO SECTION -->
+          <div id="lp-hero" class="relative overflow-hidden border-b border-zinc-800">
+            <!-- Imagem de destaque com fallback seguro e overlay escuro -->
+            <div class="absolute inset-0 z-0">
+              <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" onerror="this.onerror=null;this.src='https://placehold.co/1600x900/141417/D8DCE0?text=FORTAL+REBOQUES+%E2%80%94+FROTA+DE+ATENDIMENTO';" alt="Caminhão Plataforma de Reboque" class="w-full h-full object-cover object-center opacity-35">
+              <div class="absolute inset-0 bg-gradient-to-r from-[#0D0D0D] via-[#0D0D0D]/90 to-[#0D0D0D]/60"></div>
+              <div class="absolute inset-0 bg-gradient-to-t from-[#0D0D0D] via-transparent to-transparent"></div>
+            </div>
+
+            <!-- Filete diagonal característico -->
+            <div class="absolute top-0 right-0 w-2 h-full bg-[#E10600] fortal-slash opacity-80"></div>
+
+            <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-8 py-14 sm:py-20">
+              <div id="lp-hero-grid" class="grid md:grid-cols-12 gap-8 items-center">
+                <div class="md:col-span-7 space-y-5">
+                  <div class="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#E10600]/15 border border-[#E10600]/40 text-[#E10600] text-xs font-bold uppercase tracking-wider">
+                    <span class="w-2 h-2 rounded-full bg-[#E10600] animate-ping"></span>
+                    <span>Atendimento Ágil • Transporte Seguro</span>
+                  </div>
+
+                  <h2 class="font-display italic font-black text-3xl sm:text-5xl uppercase leading-[1.05] tracking-tight">
+                    <span class="text-white block">REBOQUE E ASSISTÊNCIA</span>
+                    <span class="brushed-steel-text block">COM FORÇA E PRECISÃO</span>
+                  </h2>
+
+                  <p class="text-zinc-300 text-sm sm:text-base max-w-xl leading-relaxed">
+                    Remoção especializada para veículos leves, utilitários, motocicletas e transporte sob demanda. Solicite atendimento imediato direto pelo WhatsApp com envio rápido da sua localização.
+                  </p>
+
+                  <!-- Botões Principais -->
+                  <div class="flex flex-wrap items-center gap-3 pt-2">
+                    <a href="#lp-solicitacao" class="px-6 py-3.5 rounded-lg bg-[#E10600] hover:bg-[#c20500] text-white font-display italic font-black uppercase tracking-wider text-sm transition shadow-lg shadow-[#E10600]/30 flex items-center gap-2">
+                      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                      <span>Solicitar Reboque</span>
+                    </a>
+                    <a href="#lp-simulador" class="px-6 py-3.5 rounded-lg bg-zinc-900/90 hover:bg-zinc-800 border border-zinc-700 text-white font-display italic font-bold uppercase tracking-wider text-sm transition">
+                      Simular Atendimento
+                    </a>
+                  </div>
+
+                  <!-- Selos de Confiança (sem inventar métricas falsas) -->
+                  <div class="grid grid-cols-3 gap-3 pt-4 border-t border-zinc-800/80 max-w-lg">
+                    <div>
+                      <span class="font-display italic font-extrabold text-sm text-white block">PLATAFORMA</span>
+                      <span class="text-[11px] text-zinc-400">Transporte seguro</span>
+                    </div>
+                    <div>
+                      <span class="font-display italic font-extrabold text-sm text-white block">WHATSAPP DIRETO</span>
+                      <span class="text-[11px] text-zinc-400">Triagem imediata</span>
+                    </div>
+                    <div>
+                      <span class="font-display italic font-extrabold text-sm text-white block">FROTA PRÓPRIA</span>
+                      <span class="text-[11px] text-zinc-400">Equipamento técnico</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Card Flutuante de Acesso Rápido no Hero -->
+                <div class="md:col-span-5">
+                  <div class="bg-[#141418]/95 backdrop-blur border border-zinc-800 rounded-2xl p-6 shadow-2xl space-y-4">
+                    <div class="flex items-center justify-between border-b border-zinc-800 pb-3">
+                      <span class="font-display italic font-bold text-sm uppercase text-white">Chamado Express</span>
+                      <span class="text-[10px] px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 font-semibold">Central Online</span>
+                    </div>
+                    <p class="text-xs text-zinc-400 leading-relaxed">
+                      Precisa de remoção agora? Preencha os dados essenciais abaixo ou utilize o formulário completo para gerar o resumo no WhatsApp.
+                    </p>
+                    <div class="space-y-2.5 text-xs">
+                      <div class="p-3 rounded-lg bg-black/70 border border-zinc-800 flex items-center gap-3">
+                        <span class="w-6 h-6 rounded bg-[#E10600]/20 text-[#E10600] flex items-center justify-center font-bold">1</span>
+                        <span class="text-zinc-300">Informe origem, destino e veículo</span>
+                      </div>
+                      <div class="p-3 rounded-lg bg-black/70 border border-zinc-800 flex items-center gap-3">
+                        <span class="w-6 h-6 rounded bg-[#E10600]/20 text-[#E10600] flex items-center justify-center font-bold">2</span>
+                        <span class="text-zinc-300">Sistema estrutura sua solicitação</span>
+                      </div>
+                      <div class="p-3 rounded-lg bg-black/70 border border-zinc-800 flex items-center gap-3">
+                        <span class="w-6 h-6 rounded bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold">3</span>
+                        <span class="text-zinc-300">Envio direto ao WhatsApp Fortal Reboques</span>
+                      </div>
+                    </div>
+                    <a href="#lp-solicitacao" class="block w-full text-center py-3 rounded-lg bg-white hover:bg-zinc-200 text-black font-display italic font-black uppercase text-xs tracking-wider transition">
+                      Iniciar Solicitação Agora →
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- SEÇÃO 03: SOLICITAÇÃO DE REBOQUE + DEMONSTRAÇÃO WHATSAPP -->
+          <div id="lp-solicitacao" class="max-w-6xl mx-auto px-4 sm:px-8 py-14 border-b border-zinc-800/80">
+            <div class="mb-8">
+              <span class="text-xs font-bold uppercase tracking-widest text-[#E10600]">Atendimento Direto</span>
+              <h3 class="font-display italic font-black text-2xl sm:text-3xl uppercase text-white mt-1">Solicitação Rápida de Reboque</h3>
+              <p class="text-xs sm:text-sm text-zinc-400 mt-1">Teste o formulário interativo abaixo e veja como os dados são organizados automaticamente para o WhatsApp.</p>
+            </div>
+
+            <div id="lp-form-grid" class="grid lg:grid-cols-12 gap-8 items-start">
+              <!-- Formulário -->
+              <form id="tow-request-form" onsubmit="handleTowSubmit(event)" class="lg:col-span-7 bg-[#141418] border border-zinc-800 rounded-2xl p-6 space-y-4">
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs font-semibold text-zinc-300 mb-1.5">Nome do Solicitante *</label>
+                    <input type="text" id="req-name" required="" placeholder="Ex.: Carlos Eduardo" oninput="updateWhatsappPreview()" class="w-full px-3.5 py-2.5 rounded-lg bg-black border border-zinc-700 text-sm text-white placeholder-zinc-500 focus:border-[#E10600] focus:outline-none">
+                  </div>
+                  <div>
+                    <label class="block text-xs font-semibold text-zinc-300 mb-1.5">Telefone / WhatsApp *</label>
+                    <input type="tel" id="req-phone" required="" placeholder="Ex.: (85) 99999-0000" oninput="updateWhatsappPreview()" class="w-full px-3.5 py-2.5 rounded-lg bg-black border border-zinc-700 text-sm text-white placeholder-zinc-500 focus:border-[#E10600] focus:outline-none">
+                  </div>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs font-semibold text-zinc-300 mb-1.5">Localização de Origem *</label>
+                    <input type="text" id="req-origin" required="" placeholder="Ex.: Av. Godofredo Maciel, Parangaba" oninput="updateWhatsappPreview()" class="w-full px-3.5 py-2.5 rounded-lg bg-black border border-zinc-700 text-sm text-white placeholder-zinc-500 focus:border-[#E10600] focus:outline-none">
+                  </div>
+                  <div>
+                    <label class="block text-xs font-semibold text-zinc-300 mb-1.5">Destino Desejado *</label>
+                    <input type="text" id="req-destination" required="" placeholder="Ex.: Oficina / Residência / Bairro" oninput="updateWhatsappPreview()" class="w-full px-3.5 py-2.5 rounded-lg bg-black border border-zinc-700 text-sm text-white placeholder-zinc-500 focus:border-[#E10600] focus:outline-none">
+                  </div>
+                </div>
+
+                <div>
+                  <label class="block text-xs font-semibold text-zinc-300 mb-1.5">Tipo de Veículo *</label>
+                  <select id="req-vehicle" onchange="updateWhatsappPreview()" class="w-full px-3.5 py-2.5 rounded-lg bg-black border border-zinc-700 text-sm text-white focus:border-[#E10600] focus:outline-none">
+                    <option value="Automóvel de Passeio (Hatch / Sedan)">Automóvel de Passeio (Hatch / Sedan)</option>
+                    <option value="SUV / Caminhonete / Utilitário">SUV / Caminhonete / Utilitário</option>
+                    <option value="Motocicleta">Motocicleta</option>
+                    <option value="Veículo Leve Comercial / Van">Veículo Leve Comercial / Van</option>
+                    <option value="Outro Equipamento / Sob Consulta">Outro Equipamento / Sob Consulta</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label class="block text-xs font-semibold text-zinc-300 mb-1.5">Descrição da Ocorrência</label>
+                  <textarea id="req-issue" rows="2" placeholder="Ex.: Pane elétrica, pneu furado, veículo não liga, transporte agendado..." oninput="updateWhatsappPreview()" class="w-full px-3.5 py-2.5 rounded-lg bg-black border border-zinc-700 text-sm text-white placeholder-zinc-500 focus:border-[#E10600] focus:outline-none"></textarea>
+                </div>
+
+                <button type="submit" class="w-full py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-display italic font-extrabold uppercase tracking-wider text-sm transition shadow-lg shadow-emerald-950 flex items-center justify-center gap-2">
+                  <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"></path></svg>
+                  <span>Gerar Mensagem para WhatsApp</span>
+                </button>
+              </form>
+
+              <!-- Prévia Realista da Mensagem no WhatsApp -->
+              <div class="lg:col-span-5 bg-[#0B141A] border border-zinc-800 rounded-2xl overflow-hidden shadow-xl">
+                <div class="bg-[#202C33] px-4 py-3 flex items-center justify-between border-b border-zinc-800">
+                  <div class="flex items-center gap-2.5">
+                    <div class="w-8 h-8 rounded-full bg-[#E10600] flex items-center justify-center font-display italic font-black text-xs text-white">FR</div>
+                    <div>
+                      <span class="text-xs font-bold text-white block">Fortal Reboques • Central</span>
+                      <span class="text-[10px] text-emerald-400">Prévia automática da mensagem</span>
+                    </div>
+                  </div>
+                  <button type="button" onclick="copyWhatsappMessage()" class="text-[11px] px-2.5 py-1 rounded bg-zinc-800 hover:bg-zinc-700 text-zinc-200 transition">
+                    Copiar Texto
+                  </button>
+                </div>
+
+                <div class="p-5 space-y-3 bg-[radial-gradient(#1f2c34_1px,transparent_1px)] [background-size:16px_16px]">
+                  <div class="bg-[#005C4B] text-zinc-100 rounded-xl rounded-tr-none p-4 text-xs leading-relaxed shadow-md font-sans whitespace-pre-line" id="whatsapp-preview-box">
+*SOLICITAÇÃO DE REBOQUE — FORTAL REBOQUES*
+────────────────────
+*Cliente:* [Seu Nome]
+*Contato:* [Seu Telefone]
+*Origem:* [Local de Retirada]
+*Destino:* [Local de Entrega]
+*Veículo:* Automóvel de Passeio (Hatch / Sedan)
+*Ocorrência:* Não informada
+────────────────────
+_Enviado via Landing Page Oficial_
+                  </div>
+                  <div id="whatsapp-feedback" class="hidden text-center text-[11px] text-emerald-400 bg-emerald-950/80 border border-emerald-800 rounded-lg py-2 px-3">
+                    ✓ Simulação concluída! Na versão final, este clique abrirá o aplicativo WhatsApp da Fortal Reboques com a mensagem pronta.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- SEÇÃO 04: SIMULADOR CONCEITUAL DE ATENDIMENTO -->
+          <div id="lp-simulador" class="bg-[#121216] border-b border-zinc-800/80 py-14 px-4 sm:px-8">
+            <div class="max-w-6xl mx-auto">
+              <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+                <div>
+                  <span class="text-xs font-bold uppercase tracking-widest text-[#E10600]">Ferramenta Interativa</span>
+                  <h3 class="font-display italic font-black text-2xl sm:text-3xl uppercase text-white mt-1">Simulador de Estimativa de Atendimento</h3>
+                  <p class="text-xs sm:text-sm text-zinc-400 mt-1">Configure os parâmetros do trajeto para solicitar uma cotação rápida sem compromisso.</p>
+                </div>
+                <span class="text-[11px] text-zinc-400 bg-zinc-900 border border-zinc-800 px-3 py-1.5 rounded-lg">
+                  * Valores oficiais calculados pela equipe conforme deslocamento real
+                </span>
+              </div>
+
+              <div class="bg-[#0D0D0D] border border-zinc-800 rounded-2xl p-6 grid md:grid-cols-4 gap-4 items-end">
+                <div>
+                  <label class="block text-xs font-semibold text-zinc-400 mb-1.5">Tipo de Remoção</label>
+                  <select id="sim-type" class="w-full px-3.5 py-2.5 rounded-lg bg-zinc-900 border border-zinc-700 text-xs text-white focus:border-[#E10600] focus:outline-none">
+                    <option value="Urbana (Mesma Cidade)">Urbana (Mesma Cidade)</option>
+                    <option value="Intermunicipal / Rodovia">Intermunicipal / Rodovia</option>
+                    <option value="Transporte Agendado">Transporte Agendado</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-zinc-400 mb-1.5">Porte do Veículo</label>
+                  <select id="sim-size" class="w-full px-3.5 py-2.5 rounded-lg bg-zinc-900 border border-zinc-700 text-xs text-white focus:border-[#E10600] focus:outline-none">
+                    <option value="Moto / Leve">Moto / Veículo Leve</option>
+                    <option value="Sedan / SUV">Sedan / SUV</option>
+                    <option value="Utilitário / Carga Leve">Utilitário / Carga Leve</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-zinc-400 mb-1.5">Condição do Veículo</label>
+                  <select id="sim-condition" class="w-full px-3.5 py-2.5 rounded-lg bg-zinc-900 border border-zinc-700 text-xs text-white focus:border-[#E10600] focus:outline-none">
+                    <option value="Rodando / Neutro livre">Rodando / Neutro livre</option>
+                    <option value="Roda travada / Subsolo">Roda travada / Subsolo</option>
+                    <option value="Sinistrado">Sinistrado</option>
+                  </select>
+                </div>
+                <div>
+                  <button type="button" onclick="transferSimulatorToForm()" class="w-full py-2.5 px-4 rounded-lg bg-[#E10600] hover:bg-[#c20500] text-white font-display italic font-extrabold uppercase text-xs tracking-wider transition">
+                    Solicitar Cotação →
+                  </button>
+                </div>
+              </div>
+              <p id="sim-feedback" class="hidden mt-3 text-xs text-emerald-400">
+                ✓ Parâmetros transferidos para o formulário de solicitação acima! Complete seu endereço para enviar.
+              </p>
+            </div>
+          </div>
+
+          <!-- SEÇÃO 05: SERVIÇOS -->
+          <div id="lp-servicos" class="max-w-6xl mx-auto px-4 sm:px-8 py-14 border-b border-zinc-800/80">
+            <div class="mb-8">
+              <span class="text-xs font-bold uppercase tracking-widest text-[#E10600]">Soluções Especializadas</span>
+              <h3 class="font-display italic font-black text-2xl sm:text-3xl uppercase text-white mt-1">Nossos Serviços</h3>
+              <p class="text-xs text-zinc-400 mt-1">Estrutura preparada para atender diferentes demandas de remoção e transporte (personalizável com o portfólio oficial).</p>
+            </div>
+
+            <div id="lp-services-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+              <!-- Card 1 -->
+              <div class="group bg-[#141418] hover:bg-[#19191E] border border-zinc-800 hover:border-[#E10600]/60 rounded-2xl p-6 transition">
+                <div class="w-11 h-11 rounded-xl bg-[#E10600]/15 border border-[#E10600]/30 text-[#E10600] flex items-center justify-center mb-4">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path></svg>
+                </div>
+                <h4 class="font-display italic font-bold text-lg uppercase text-white">Reboque Plataforma</h4>
+                <p class="text-xs text-zinc-400 mt-2 leading-relaxed">Transporte seguro sobre plataforma hidráulica para automóveis de passeio, SUVs e utilitários sem contato dos pneus com o solo.</p>
+              </div>
+              <!-- Card 2 -->
+              <div class="group bg-[#141418] hover:bg-[#19191E] border border-zinc-800 hover:border-[#E10600]/60 rounded-2xl p-6 transition">
+                <div class="w-11 h-11 rounded-xl bg-[#E10600]/15 border border-[#E10600]/30 text-[#E10600] flex items-center justify-center mb-4">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                </div>
+                <h4 class="font-display italic font-bold text-lg uppercase text-white">Socorro Emergencial</h4>
+                <p class="text-xs text-zinc-400 mt-2 leading-relaxed">Atendimento ágil em casos de pane mecânica, pane elétrica ou imobilização em vias urbanas e rodovias.</p>
+              </div>
+              <!-- Card 3 -->
+              <div class="group bg-[#141418] hover:bg-[#19191E] border border-zinc-800 hover:border-[#E10600]/60 rounded-2xl p-6 transition">
+                <div class="w-11 h-11 rounded-xl bg-[#E10600]/15 border border-[#E10600]/30 text-[#E10600] flex items-center justify-center mb-4">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                </div>
+                <h4 class="font-display italic font-bold text-lg uppercase text-white">Transporte Especializado</h4>
+                <p class="text-xs text-zinc-400 mt-2 leading-relaxed">Remoção programada de motocicletas, veículos rebaixados, equipamentos e traslados intermunicipais.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- SEÇÃO 06 & 07: DIFERENCIAIS E ÁREA DE ATENDIMENTO -->
+          <div id="lp-cobertura" class="bg-[#121216] border-b border-zinc-800/80 py-14 px-4 sm:px-8">
+            <div class="max-w-6xl mx-auto grid lg:grid-cols-12 gap-8 items-center">
+              <div class="lg:col-span-6 space-y-4">
+                <span class="text-xs font-bold uppercase tracking-widest text-[#E10600]">Por que escolher a Fortal Reboques</span>
+                <h3 class="font-display italic font-black text-2xl sm:text-3xl uppercase text-white">Compromisso com Segurança e Pontualidade</h3>
+                <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
+                  Cada remoção é conduzida com procedimentos técnicos de amarração e embarque, protegendo a integridade do seu patrimônio do início ao fim do trajeto.
+                </p>
+                <div class="grid grid-cols-2 gap-3 pt-2">
+                  <div class="p-3.5 rounded-xl bg-[#0D0D0D] border border-zinc-800">
+                    <span class="text-[#E10600] font-bold text-xs block">✓ Amarração Técnica</span>
+                    <span class="text-[11px] text-zinc-400">Cintas e equipamentos adequados</span>
+                  </div>
+                  <div class="p-3.5 rounded-xl bg-[#0D0D0D] border border-zinc-800">
+                    <span class="text-[#E10600] font-bold text-xs block">✓ Atendimento Direto</span>
+                    <span class="text-[11px] text-zinc-400">Comunicação clara sem intermediários</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Bloco Área de Atendimento -->
+              <div class="lg:col-span-6 bg-[#0D0D0D] border border-zinc-800 rounded-2xl p-6 space-y-4">
+                <div class="flex items-center justify-between">
+                  <h4 class="font-display italic font-bold text-lg uppercase text-white">Área de Atendimento</h4>
+                  <span class="text-[11px] px-2.5 py-0.5 rounded bg-[#E10600]/15 text-[#E10600] font-semibold">Cobertura Regional</span>
+                </div>
+                <p class="text-xs text-zinc-400">
+                  Atuação local e deslocamentos sob consulta. *(As cidades, bairros e rodovias oficiais serão inseridos conforme confirmação da empresa)*:
+                </p>
+                <div class="grid grid-cols-2 gap-2.5 text-xs">
+                  <div class="p-3 rounded-lg bg-zinc-900 border border-zinc-800 flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-[#E10600]"></span>
+                    <span>Base Local / Capital</span>
+                  </div>
+                  <div class="p-3 rounded-lg bg-zinc-900 border border-zinc-800 flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-[#E10600]"></span>
+                    <span>Região Metropolitana</span>
+                  </div>
+                  <div class="p-3 rounded-lg bg-zinc-900 border border-zinc-800 flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-[#E10600]"></span>
+                    <span>Principais Rodovias</span>
+                  </div>
+                  <div class="p-3 rounded-lg bg-zinc-900 border border-zinc-800 flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-[#E10600]"></span>
+                    <span>Viagens Sob Consulta</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- SEÇÃO 08: GALERIA DA FROTA (ESPACOS PARA FOTOS REAIS) -->
+          <div id="lp-galeria" class="max-w-6xl mx-auto px-4 sm:px-8 py-14 border-b border-zinc-800/80">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-8">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-[#E10600]">Estrutura Operacional</span>
+                <h3 class="font-display italic font-black text-2xl sm:text-3xl uppercase text-white mt-1">Galeria de Operações &amp; Frota</h3>
+              </div>
+              <span class="text-[11px] text-zinc-400">* Espaços reservados para as fotografias reais dos veículos da Fortal Reboques</span>
+            </div>
+
+            <div id="lp-gallery-grid" class="grid sm:grid-cols-3 gap-4">
+              <div class="group relative rounded-xl overflow-hidden border border-zinc-800 aspect-[4/3] bg-zinc-900">
+                <img src="https://placehold.co/800x600/1F1F23/D8DCE0?text=FOTO+REAL+FROTA+01" onerror="this.onerror=null;this.src='https://placehold.co/800x600/1F1F23/D8DCE0?text=FOTO+REAL+FROTA+01';" alt="Operação de Reboque 1" class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent flex items-end p-4">
+                  <span class="text-xs font-bold uppercase tracking-wider text-white">Caminhão Plataforma • Frota</span>
+                </div>
+              </div>
+              <div class="group relative rounded-xl overflow-hidden border border-zinc-800 aspect-[4/3] bg-zinc-900">
+                <img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&amp;fit=crop&amp;w=800&amp;q=80" onerror="this.onerror=null;this.src='https://placehold.co/800x600/1F1F23/D8DCE0?text=FOTO+REAL+FROTA+02';" alt="Operação de Reboque 2" class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent flex items-end p-4">
+                  <span class="text-xs font-bold uppercase tracking-wider text-white">Transporte Rodoviário Seguro</span>
+                </div>
+              </div>
+              <div class="group relative rounded-xl overflow-hidden border border-zinc-800 aspect-[4/3] bg-zinc-900">
+                <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&amp;fit=crop&amp;w=800&amp;q=80" onerror="this.onerror=null;this.src='https://placehold.co/800x600/1F1F23/D8DCE0?text=FOTO+REAL+FROTA+03';" alt="Operação de Reboque 3" class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent flex items-end p-4">
+                  <span class="text-xs font-bold uppercase tracking-wider text-white">Equipamentos de Amarração</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- SEÇÃO 09: CHAMADA PARA AÇÃO FINAL -->
+          <div class="bg-gradient-to-r from-[#E10600] to-[#9A0400] py-12 px-4 sm:px-8">
+            <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+              <div class="space-y-1">
+                <h3 class="font-display italic font-black text-2xl sm:text-3xl uppercase text-white">Precisa de atendimento agora?</h3>
+                <p class="text-xs sm:text-sm text-white/90">Fale diretamente com a equipe da Fortal Reboques e solicite suporte imediato.</p>
+              </div>
+              <a href="#lp-solicitacao" class="px-7 py-3.5 rounded-xl bg-[#0D0D0D] hover:bg-zinc-900 text-white font-display italic font-extrabold uppercase text-xs tracking-wider shadow-xl transition">
+                Solicitar Atendimento Via WhatsApp →
+              </a>
+            </div>
+          </div>
+
+          <!-- SEÇÃO 10: FOOTER INSTITUCIONAL -->
+          <footer class="bg-[#08080A] px-4 sm:px-8 py-10 text-xs text-zinc-400">
+            <div class="max-w-6xl mx-auto grid sm:grid-cols-3 gap-8 pb-8 border-b border-zinc-800/80">
+              <div class="space-y-3">
+                <span class="font-display italic font-black text-xl text-white uppercase tracking-wider block">FORTAL <span class="text-[#E10600]">REBOQUES</span></span>
+                <p class="leading-relaxed">Especialistas em reboque, remoção técnica e transporte veicular com agilidade e segurança.</p>
+              </div>
+              <div class="space-y-2">
+                <span class="font-bold text-white uppercase block">Contato Comercial</span>
+                <p>WhatsApp / Telefone: [Inserir número oficial]</p>
+                <p>E-mail: [Inserir e-mail comercial]</p>
+                <p>Base Operacional: [Inserir cidade / endereço]</p>
+              </div>
+              <div class="space-y-2">
+                <span class="font-bold text-white uppercase block">Navegação Rápida</span>
+                <ul class="space-y-1">
+                  <li><a href="#lp-solicitacao" class="hover:text-white">Solicitar Reboque</a></li>
+                  <li><a href="#lp-simulador" class="hover:text-white">Simulador de Atendimento</a></li>
+                  <li><a href="#lp-servicos" class="hover:text-white">Serviços</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="max-w-6xl mx-auto pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px] text-zinc-500">
+              <span>© 2026 Fortal Reboques. Todos os direitos reservados.</span>
+              <span>Protótipo Conceitual — Versão Beta</span>
+            </div>
+          </footer>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 3: DIREÇÃO DE ARTE, BRANDING E FLUXO DE CONVERSÃO                -->
+  <!-- ===================================================================== -->
+  <section id="view-arquitetura" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-10 hidden">
+    <div class="bg-[#121215] border border-zinc-800 rounded-2xl p-7 sm:p-8 space-y-6">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-widest text-[#E10600]">Engenharia de Experiência &amp; Marca</span>
+        <h3 class="font-display italic font-black text-2xl uppercase text-white mt-1">Como a Landing Page Converte Visitantes em Chamados</h3>
+      </div>
+
+      <!-- Diagrama Visual de Fluxo -->
+      <div class="grid md:grid-cols-4 gap-4">
+        <div class="p-5 rounded-xl bg-black border border-zinc-800 relative">
+          <span class="text-xs font-mono text-[#E10600] font-bold">PASSO 01</span>
+          <h4 class="font-bold text-white text-sm mt-1">Atração &amp; Impacto</h4>
+          <p class="text-xs text-zinc-400 mt-2">O cliente encontra a Fortal Reboques no Google ou Instagram e identifica imediatamente profissionalismo e autoridade visual.</p>
+        </div>
+        <div class="p-5 rounded-xl bg-black border border-zinc-800 relative">
+          <span class="text-xs font-mono text-[#E10600] font-bold">PASSO 02</span>
+          <h4 class="font-bold text-white text-sm mt-1">Triagem Guiada</h4>
+          <p class="text-xs text-zinc-400 mt-2">Em menos de 30 segundos, o motorista informa origem, destino e veículo sem precisar digitar textos longos no celular.</p>
+        </div>
+        <div class="p-5 rounded-xl bg-black border border-zinc-800 relative">
+          <span class="text-xs font-mono text-[#E10600] font-bold">PASSO 03</span>
+          <h4 class="font-bold text-white text-sm mt-1">Hand-off para WhatsApp</h4>
+          <p class="text-xs text-zinc-400 mt-2">A página organiza os dados em uma mensagem estruturada e abre o WhatsApp da central pronto para envio.</p>
+        </div>
+        <div class="p-5 rounded-xl bg-black border border-emerald-900/60 relative">
+          <span class="text-xs font-mono text-emerald-400 font-bold">PASSO 04</span>
+          <h4 class="font-bold text-white text-sm mt-1">Orçamento &amp; Despacho</h4>
+          <p class="text-xs text-zinc-400 mt-2">A equipe da Fortal Reboques recebe todas as informações completas logo na primeira mensagem, agilizando o fechamento.</p>
+        </div>
+      </div>
+
+      <!-- Diretrizes de Direção de Arte -->
+      <div class="grid md:grid-cols-2 gap-6 pt-4 border-t border-zinc-800">
+        <div class="space-y-2">
+          <h4 class="font-display italic font-bold text-base uppercase text-white">Fidelidade à Identidade Visual Original</h4>
+          <p class="text-xs text-zinc-300 leading-relaxed">
+            Diferente de templates genéricos brancos e azulados, o projeto preserva a assinatura visual da <strong>Fortal Reboques</strong>: fundo em <strong>Preto Carbono (#0D0D0D)</strong>, tipografia itálica expandida com acabamento em <strong>Prata Aço Escovado (#D8DCE0)</strong> e gatilhos de ação em <strong>Vermelho Tração (#E10600)</strong>, criando unidade total entre o caminhão, o cartão de visitas e o site.
+          </p>
+        </div>
+        <div class="space-y-2">
+          <h4 class="font-display italic font-bold text-base uppercase text-white">Incorporação das Referências Visuais</h4>
+          <p class="text-xs text-zinc-300 leading-relaxed">
+            Das referências apresentadas, absorvemos as melhores práticas de conversão do setor de reboques (towing): formulário visível logo na primeira dobra/segunda seção, cards claros de serviços, blocos de prova de confiabilidade e destaque fotográfico real da frota em operação.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL CUSTOMIZADO DE ACEITE (SEM ALERT) -->
+  <div id="approval-modal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-[#141418] border border-zinc-700 rounded-2xl max-w-md w-full p-6 space-y-4 shadow-2xl">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold text-lg">✓</div>
+        <div>
+          <h4 class="font-display italic font-bold text-lg uppercase text-white">Proposta Pronta para Formalização</h4>
+          <p class="text-xs text-zinc-400">Fortal Reboques • Landing Page de Alta Conversão</p>
+        </div>
+      </div>
+      <p class="text-xs text-zinc-300 leading-relaxed">
+        Você pode clicar em <strong>"Imprimir / Salvar PDF"</strong> no topo da página para gerar o documento oficial com os campos preenchidos e compartilhar via WhatsApp ou e-mail.
+      </p>
+      <div class="flex justify-end gap-2 pt-2">
+        <button onclick="closeApprovalModal()" class="px-4 py-2 rounded-lg bg-zinc-800 hover:bg-zinc-700 text-xs font-semibold text-white">Fechar</button>
+        <button onclick="closeApprovalModal(); window.print();" class="px-4 py-2 rounded-lg bg-[#E10600] hover:bg-[#c20500] text-xs font-bold text-white">Exportar PDF Agora</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- SCRIPTS DE INTERATIVIDADE DO PROTÓTIPO E NAVEGAÇÃO                    -->
+  <!-- ===================================================================== -->
+  <script>
+    // Alternância entre as 3 visões principais (Proposta, Protótipo Beta, Arquitetura)
+    function switchMainView(viewName) {
+      const views = ['proposta', 'prototipo', 'arquitetura'];
+      views.forEach(v => {
+        const section = document.getElementById('view-' + v);
+        const tab = document.getElementById('tab-' + v);
+        const mobTab = document.getElementById('mob-tab-' + v);
+
+        if (v === viewName) {
+          section.classList.remove('hidden');
+          if (tab) {
+            tab.classList.add('bg-[#E10600]', 'text-white', 'shadow-lg');
+            tab.classList.remove('text-zinc-400');
+          }
+          if (mobTab) {
+            mobTab.classList.add('bg-[#E10600]', 'text-white');
+            mobTab.classList.remove('text-zinc-400');
+          }
+        } else {
+          section.classList.add('hidden');
+          if (tab) {
+            tab.classList.remove('bg-[#E10600]', 'text-white', 'shadow-lg');
+            tab.classList.add('text-zinc-400');
+          }
+          if (mobTab) {
+            mobTab.classList.remove('bg-[#E10600]', 'text-white');
+            mobTab.classList.add('text-zinc-400');
+          }
+        }
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Alternância Desktop / Mobile dentro do Protótipo Beta
+    function setPreviewDevice(mode) {
+      const wrapper = document.getElementById('preview-wrapper');
+      const btnDesk = document.getElementById('btn-device-desktop');
+      const btnMob = document.getElementById('btn-device-mobile');
+      const desktopNav = document.getElementById('lp-desktop-nav');
+      const heroGrid = document.getElementById('lp-hero-grid');
+      const formGrid = document.getElementById('lp-form-grid');
+      const servicesGrid = document.getElementById('lp-services-grid');
+      const galleryGrid = document.getElementById('lp-gallery-grid');
+
+      if (mode === 'mobile') {
+        wrapper.style.maxWidth = '390px';
+        btnMob.classList.add('bg-[#E10600]', 'text-white');
+        btnMob.classList.remove('text-zinc-400');
+        btnDesk.classList.remove('bg-[#E10600]', 'text-white');
+        btnDesk.classList.add('text-zinc-400');
+
+        // Força layout mobile dentro da simulação
+        desktopNav.classList.remove('md:flex');
+        heroGrid.classList.remove('md:grid-cols-12');
+        formGrid.classList.remove('lg:grid-cols-12');
+        servicesGrid.classList.remove('sm:grid-cols-2', 'lg:grid-cols-3');
+        galleryGrid.classList.remove('sm:grid-cols-3');
+      } else {
+        wrapper.style.maxWidth = '100%';
+        btnDesk.classList.add('bg-[#E10600]', 'text-white');
+        btnDesk.classList.remove('text-zinc-400');
+        btnMob.classList.remove('bg-[#E10600]', 'text-white');
+        btnMob.classList.add('text-zinc-400');
+
+        // Restaura layout desktop
+        desktopNav.classList.add('md:flex');
+        heroGrid.classList.add('md:grid-cols-12');
+        formGrid.classList.add('lg:grid-cols-12');
+        servicesGrid.classList.add('sm:grid-cols-2', 'lg:grid-cols-3');
+        galleryGrid.classList.add('sm:grid-cols-3');
+      }
+    }
+
+    // Atualização dinâmica da prévia da mensagem no WhatsApp
+    function updateWhatsappPreview() {
+      const name = document.getElementById('req-name').value.trim() || '[Seu Nome]';
+      const phone = document.getElementById('req-phone').value.trim() || '[Seu Telefone]';
+      const origin = document.getElementById('req-origin').value.trim() || '[Local de Retirada]';
+      const dest = document.getElementById('req-destination').value.trim() || '[Local de Entrega]';
+      const vehicle = document.getElementById('req-vehicle').value;
+      const issue = document.getElementById('req-issue').value.trim() || 'Não informada';
+
+      const msg = `*SOLICITAÇÃO DE REBOQUE — FORTAL REBOQUES*
+────────────────────
+*Cliente:* ${name}
+*Contato:* ${phone}
+*Origem:* ${origin}
+*Destino:* ${dest}
+*Veículo:* ${vehicle}
+*Ocorrência:* ${issue}
+────────────────────
+_Enviado via Landing Page Oficial_`;
+
+      document.getElementById('whatsapp-preview-box').textContent = msg;
+    }
+
+    function handleTowSubmit(e) {
+      e.preventDefault();
+      updateWhatsappPreview();
+      const fb = document.getElementById('whatsapp-feedback');
+      fb.classList.remove('hidden');
+    }
+
+    function copyWhatsappMessage() {
+      const text = document.getElementById('whatsapp-preview-box').textContent;
+      const tempArea = document.createElement('textarea');
+      tempArea.value = text;
+      document.body.appendChild(tempArea);
+      tempArea.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempArea);
+
+      const fb = document.getElementById('whatsapp-feedback');
+      fb.textContent = '✓ Texto da mensagem copiado para a área de transferência!';
+      fb.classList.remove('hidden');
+    }
+
+    // Transfere dados do Simulador para o Formulário principal
+    function transferSimulatorToForm() {
+      const type = document.getElementById('sim-type').value;
+      const size = document.getElementById('sim-size').value;
+      const cond = document.getElementById('sim-condition').value;
+
+      document.getElementById('req-issue').value = `Simulação: ${type} | Porte: ${size} | Condição: ${cond}`;
+      updateWhatsappPreview();
+
+      document.getElementById('sim-feedback').classList.remove('hidden');
+      document.getElementById('lp-solicitacao').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function openApprovalModal() {
+      document.getElementById('approval-modal').classList.remove('hidden');
+    }
+
+    function closeApprovalModal() {
+      document.getElementById('approval-modal').classList.add('hidden');
+    }
+  </script>
+
+</body></html>
